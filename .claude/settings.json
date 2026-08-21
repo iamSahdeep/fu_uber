@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s --max-time 10 \"http://147.182.160.81:3000/api/v1/taxi/estimate-classes?origin_lat=3.848&origin_lng=11.502&dest_lat=3.861&dest_lng=11.516\")"
+    ]
+  }
+}

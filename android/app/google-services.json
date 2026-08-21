@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1033364425727",
+    "project_id": "saamayaocity",
+    "storage_bucket": "saamayaocity.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1033364425727:android:ac4b741ca31dff75fb35ca",
+        "android_client_info": {
+          "package_name": "com.saamaya.fu_uber"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBE_oq3tDwHIks9KACX0BWaDjX4LUt3JpA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
