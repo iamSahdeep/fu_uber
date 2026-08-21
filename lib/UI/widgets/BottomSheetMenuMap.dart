@@ -1,4 +1,4 @@
-import 'package:carousel_slider/carousel_slider.dart';
+import 'package:carousel_slider_plus/carousel_slider_plus.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:fu_uber/Core/Constants/DemoData.dart';
@@ -57,11 +57,13 @@ class BottomSheetMapMenu extends StatelessWidget {
                       ),
                     ),
                     CarouselSlider(
-                      enableInfiniteScroll: false,
-                      initialPage: 1,
-                      enlargeCenterPage: true,
-                      scrollDirection: Axis.horizontal,
-                      onPageChanged: currentRideCreationModel.carTypeChanged,
+                      options: CarouselOptions(
+                        enableInfiniteScroll: false,
+                        initialPage: 1,
+                        enlargeCenterPage: true,
+                        scrollDirection: Axis.horizontal,
+                        onPageChanged: (index, reason) => currentRideCreationModel.carTypeChanged(index),
+                      ),
                       items: DemoData.typesOfCar.map((i) {
                         return Builder(
                           builder: (BuildContext context) {
@@ -111,7 +113,7 @@ class BottomSheetMapMenu extends StatelessWidget {
                     Future.delayed(Duration(seconds: 5), () {
                       uiNotifiersModel.searchingRideNotify();
                       navigatorKey.currentState
-                          .pushReplacementNamed(OnGoingRideScreen.route);
+                          ?.pushReplacementNamed(OnGoingRideScreen.route);
                     });
                   },
                   child: Container(

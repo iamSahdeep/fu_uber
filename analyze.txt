@@ -1,0 +1,173 @@
+Analyzing fu_uber...                                            
+
+warning • The URI 'package:flutter_lints/flutter.yaml' included in '/Users/tech/Ocity/fu_uber/analysis_options.yaml' can't be found when analyzing '/Users/tech/Ocity/fu_uber' • analysis_options.yaml:10:10 • include_file_not_found
+   info • The import of 'package:flutter/cupertino.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/Core/ProviderModels/MapModel.dart:3:8 • unnecessary_import
+   info • 'fromBytes' is deprecated and shouldn't be used. Use BitmapDescriptor.bytes method instead • lib/Core/ProviderModels/MapModel.dart:110:34 • deprecated_member_use
+   info • 'fromBytes' is deprecated and shouldn't be used. Use BitmapDescriptor.bytes method instead • lib/Core/ProviderModels/MapModel.dart:203:32 • deprecated_member_use
+   info • 'fromBytes' is deprecated and shouldn't be used. Use BitmapDescriptor.bytes method instead • lib/Core/ProviderModels/MapModel.dart:219:32 • deprecated_member_use
+   info • 'setMapStyle' is deprecated and shouldn't be used. Use GoogleMap.style instead • lib/Core/ProviderModels/MapModel.dart:298:23 • deprecated_member_use
+   info • 'fromBytes' is deprecated and shouldn't be used. Use BitmapDescriptor.bytes method instead • lib/Core/ProviderModels/MapModel.dart:333:36 • deprecated_member_use
+   info • The import of 'package:flutter/cupertino.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/Core/ProviderModels/RideBookedModel.dart:1:8 • unnecessary_import
+   info • 'setMapStyle' is deprecated and shouldn't be used. Use GoogleMap.style instead • lib/Core/ProviderModels/RideBookedModel.dart:57:23 • deprecated_member_use
+   info • 'fromBytes' is deprecated and shouldn't be used. Use BitmapDescriptor.bytes method instead • lib/Core/ProviderModels/RideBookedModel.dart:114:32 • deprecated_member_use
+   info • 'fromBytes' is deprecated and shouldn't be used. Use BitmapDescriptor.bytes method instead • lib/Core/ProviderModels/RideBookedModel.dart:121:32 • deprecated_member_use
+   info • 'fromBytes' is deprecated and shouldn't be used. Use BitmapDescriptor.bytes method instead • lib/Core/ProviderModels/RideBookedModel.dart:130:32 • deprecated_member_use
+   info • The import of 'package:flutter/cupertino.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/Core/Utils/BasicShapeUtils.dart:1:8 • unnecessary_import
+   info • The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/services.dart' • lib/Core/Utils/Utils.dart:1:8 • unnecessary_import
+warning • The value of the field '_baseUrlProd' isn't used • lib/Core/api/api_endpoints.dart:3:23 • unused_field
+warning • The value of the field '_baseUrlStaging' isn't used • lib/Core/api/api_endpoints.dart:4:23 • unused_field
+warning • Unused import: 'package:flutter/material.dart' • lib/Core/router/app_router.dart:1:8 • unused_import
+   info • The import of 'package:flutter/cupertino.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/UI/shared/CardSelectionCard.dart:1:8 • unnecessary_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/UI/shared/CircularFlatButton.dart:24:64 • deprecated_member_use
+   info • The import of 'package:flutter/cupertino.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/UI/shared/PredictionsLIstAutoComplete.dart:1:8 • unnecessary_import
+   info • The import of 'package:flutter/cupertino.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/UI/views/MainScreen.dart:1:8 • unnecessary_import
+   info • The import of 'package:flutter/widgets.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/UI/views/MainScreen.dart:3:8 • unnecessary_import
+   info • The import of 'package:flutter/cupertino.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/UI/views/OnGoingRideScreen.dart:1:8 • unnecessary_import
+   info • The import of 'package:flutter/cupertino.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/UI/views/ProfileScreen.dart:1:8 • unnecessary_import
+   info • The import of 'package:flutter/rendering.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/cupertino.dart' • lib/UI/views/ProfileScreen.dart:3:8 • unnecessary_import
+   info • The import of 'package:flutter/widgets.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/UI/views/ProfileScreen.dart:4:8 • unnecessary_import
+   info • The import of 'package:flutter/cupertino.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/UI/views/SignIn.dart:1:8 • unnecessary_import
+   info • The import of 'package:flutter/cupertino.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/UI/widgets/BottomSheetMenuMap.dart:2:8 • unnecessary_import
+   info • The import of 'package:flutter/cupertino.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/UI/widgets/DriverDetailsWithPin.dart:1:8 • unnecessary_import
+   info • The import of 'package:flutter/cupertino.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/UI/widgets/DriverReachedWidget.dart:1:8 • unnecessary_import
+   info • The import of 'package:flutter/rendering.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/cupertino.dart' • lib/UI/widgets/DriverReachedWidget.dart:3:8 • unnecessary_import
+   info • The import of 'package:flutter/cupertino.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/UI/widgets/OtpBottomSheet.dart:1:8 • unnecessary_import
+   info • The import of 'package:flutter/cupertino.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/UI/widgets/PredictionItemView.dart:1:8 • unnecessary_import
+warning • The value of the local variable 'currentRideDetailsModel' isn't used • lib/UI/widgets/SearchingRideBox.dart:17:11 • unused_local_variable
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b1_billets/presentation/screens/b1_home_screen.dart:75:54 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b1_billets/presentation/screens/b1_home_screen.dart:93:60 • deprecated_member_use
+  error • The method 'showDialog' isn't defined for the type 'TaxiService' • lib/modules/b2_taxi/data/repositories/taxi_service.dart:690:7 • undefined_method
+  error • The method 'AlertDialog' isn't defined for the type 'TaxiService' • lib/modules/b2_taxi/data/repositories/taxi_service.dart:693:27 • undefined_method
+  error • The name 'Text' isn't a class • lib/modules/b2_taxi/data/repositories/taxi_service.dart:694:24 • creation_with_non_type
+  error • The name 'Text' isn't a class • lib/modules/b2_taxi/data/repositories/taxi_service.dart:695:26 • creation_with_non_type
+  error • The method 'TextButton' isn't defined for the type 'TaxiService' • lib/modules/b2_taxi/data/repositories/taxi_service.dart:700:13 • undefined_method
+  error • Undefined name 'Navigator' • lib/modules/b2_taxi/data/repositories/taxi_service.dart:702:17 • undefined_identifier
+  error • The name 'Text' isn't a class • lib/modules/b2_taxi/data/repositories/taxi_service.dart:705:28 • creation_with_non_type
+   info • 'setMapStyle' is deprecated and shouldn't be used. Use GoogleMap.style instead • lib/modules/b2_taxi/presentation/providers/map_provider.dart:235:23 • deprecated_member_use
+warning • The declaration '_loadUserIcon' isn't referenced • lib/modules/b2_taxi/presentation/providers/map_provider.dart:796:16 • unused_element
+   info • 'setMapStyle' is deprecated and shouldn't be used. Use GoogleMap.style instead • lib/modules/b2_taxi/presentation/providers/ride_booked_provider.dart:153:23 • deprecated_member_use
+warning • The declaration '_loadCarIcon' isn't referenced • lib/modules/b2_taxi/presentation/providers/ride_booked_provider.dart:367:16 • unused_element
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/providers/ride_booked_provider.dart:395:34 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/providers/ride_booked_provider.dart:396:36 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/providers/ride_booked_provider.dart:404:34 • deprecated_member_use
+warning • Unused import: '../widgets/no_internet_widget.dart' • lib/modules/b2_taxi/presentation/screens/b2_home_screen.dart:9:8 • unused_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/b2_home_screen.dart:84:49 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/b2_home_screen.dart:211:55 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/b2_home_screen.dart:323:46 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/b2_home_screen.dart:326:37 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/b2_home_screen.dart:331:39 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/b2_home_screen.dart:365:51 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/b2_home_screen.dart:383:45 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/b2_home_screen.dart:463:108 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/b2_home_screen.dart:528:30 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/b2_home_screen.dart:530:49 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/b2_home_screen.dart:738:34 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:80:64 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:82:72 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:85:57 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:161:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:163:71 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:306:34 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:308:53 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:325:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:399:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:426:42 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:482:19 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:484:38 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:561:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:564:35 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:569:37 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:583:36 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:610:49 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:622:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:645:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:683:31 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:687:35 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/screens/ride_tracking_screen.dart:900:44 • deprecated_member_use
+warning • Unused import: '../providers/ui_notifiers_provider.dart' • lib/modules/b2_taxi/presentation/widgets/bottom_sheet_menu_map.dart:13:8 • unused_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/widgets/card_selection_card.dart:21:33 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/widgets/card_selection_card.dart:50:42 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/widgets/driver_details_with_pin.dart:34:33 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/widgets/driver_details_with_pin.dart:72:50 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/widgets/driver_details_with_pin.dart:146:50 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/widgets/driver_reached_widget.dart:29:33 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/widgets/driver_reached_widget.dart:44:35 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b2_taxi/presentation/widgets/driver_reached_widget.dart:74:41 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b3_wallet_ui/presentation/screens/b3_wallet_screen.dart:158:62 • deprecated_member_use
+warning • The value of the field '_referenceId' isn't used • lib/modules/b3_wallet_ui/presentation/screens/mtn_recharge_screen.dart:39:11 • unused_field
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b3_wallet_ui/presentation/screens/mtn_recharge_screen.dart:281:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b3_wallet_ui/presentation/screens/mtn_recharge_screen.dart:480:56 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b3_wallet_ui/presentation/screens/mtn_recharge_screen.dart:532:48 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b3_wallet_ui/presentation/screens/mtn_recharge_screen.dart:562:50 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b4_cargo/presentation/screens/b4_home_screen.dart:175:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b5_account/presentation/screens/b5_account_screen.dart:216:42 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b6_gares/presentation/screens/b6_gares_screen.dart:41:54 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/b7_support/presentation/screens/b7_support_screen.dart:117:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/e1_backoffice/presentation/screens/admin_dashboard_screen.dart:167:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/e1_backoffice/presentation/screens/admin_dashboard_screen.dart:187:22 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/e1_backoffice/presentation/screens/admin_dashboard_screen.dart:189:41 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/e2_cars/presentation/screens/e2_cars_screen.dart:96:59 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/e2_cars/presentation/screens/e2_cars_screen.dart:97:57 • deprecated_member_use
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/modules/e3_whitelabel/presentation/screens/tenant_onboarding_screen.dart:112:21 • deprecated_member_use
+warning • The value of the local variable 'auth' isn't used • lib/modules/f1_auth/presentation/screens/forgot_password_screen.dart:50:11 • unused_local_variable
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/forgot_password_screen.dart:104:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/forgot_password_screen.dart:130:37 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/forgot_password_screen.dart:147:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/forgot_password_screen.dart:151:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/forgot_password_screen.dart:159:45 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/forgot_password_screen.dart:179:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/forgot_password_screen.dart:193:43 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/forgot_password_screen.dart:201:45 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/forgot_password_screen.dart:222:46 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/forgot_password_screen.dart:246:50 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:79:46 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:91:39 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:148:45 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:213:56 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:229:54 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:265:58 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:298:69 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:304:51 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:311:69 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:331:53 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:333:72 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:346:74 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:366:53 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:368:72 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:381:74 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:405:53 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:469:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:470:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:474:35 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/login_screen.dart:481:55 • deprecated_member_use
+warning • Unused import: 'package:go_router/go_router.dart' • lib/modules/f1_auth/presentation/screens/otp_screen.dart:10:8 • unused_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/otp_screen.dart:106:44 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/otp_screen.dart:131:39 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/otp_screen.dart:172:49 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/otp_screen.dart:180:49 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/otp_screen.dart:209:46 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/otp_screen.dart:240:56 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/otp_screen.dart:278:47 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/register_screen.dart:90:39 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/register_screen.dart:92:58 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/register_screen.dart:165:48 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/register_screen.dart:187:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/register_screen.dart:300:51 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/register_screen.dart:301:51 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/register_screen.dart:304:34 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/register_screen.dart:311:54 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/splash_screen.dart:83:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/splash_screen.dart:113:41 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f1_auth/presentation/screens/splash_screen.dart:127:48 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f2_wallet_core/presentation/screens/wallet_init_screen.dart:36:46 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f2_wallet_core/presentation/screens/wallet_init_screen.dart:53:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f2_wallet_core/presentation/screens/wallet_init_screen.dart:71:58 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f2_wallet_core/presentation/screens/wallet_init_screen.dart:81:62 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f2_wallet_core/presentation/screens/wallet_init_screen.dart:104:60 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f4_devops/presentation/screens/maintenance_screen.dart:60:58 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/modules/f4_devops/presentation/screens/maintenance_screen.dart:66:48 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/shared/home/home_screen.dart:304:49 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/shared/home/home_screen.dart:320:67 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/shared/navigation/main_nav_screen.dart:48:35 • deprecated_member_use
+warning • Unused import: 'package:flutter/material.dart' • test/widget_test.dart:1:8 • unused_import
+
